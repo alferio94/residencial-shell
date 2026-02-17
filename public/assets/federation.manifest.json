@@ -1,0 +1,7 @@
+{
+  "mfe-pases": "http://localhost:4201/remoteEntry.json",
+  "mfe-pagos": "http://localhost:4202/remoteEntry.json",
+  "mfe-gastos": "http://localhost:4203/remoteEntry.json",
+  "mfe-directorio": "http://localhost:4204/remoteEntry.json",
+  "mfe-svelte": "http://localhost:4205/remoteEntry.json"
+}

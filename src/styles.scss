@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
+
+:root {
+  /* Backgrounds */
+  --bg-page: #1a1a1a;
+  --bg-card: #212121;
+  --bg-elevated: #2d2d2d;
+  --bg-placeholder: #3d3d3d;
+  --bg-border: #2d2d2d;
+
+  /* Brand & semantic colors */
+  --color-primary: #ff6b35;
+  --color-primary-hover: #e55a28;
+  --color-success: #00d4aa;
+  --color-success-hover: #00bfa0;
+  --color-danger: #ff4444;
+  --color-warning: #f39c12;
+  --color-white: #ffffff;
+  --color-gray: #777777;
+  --color-gray-light: #aaaaaa;
+  --color-black-text: #0d0d0d;
+
+  /* Typography */
+  --font-heading: 'Oswald', sans-serif;
+  --font-body: 'JetBrains Mono', monospace;
+
+  /* Radii */
+  --radius: 16px;
+  --radius-sm: 8px;
+  --radius-xs: 4px;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-page);
+  color: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: var(--font-body);
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Focus ring for accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Skip link for screen readers */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 0;
+  padding: 0.5rem 1rem;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-weight: 700;
+  z-index: 9999;
+  border-radius: 0 0 8px 0;
+  text-decoration: none;
+
+  &:focus {
+    top: 0;
+  }
+}
+
+/* Global scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--bg-elevated) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-elevated);
+  border-radius: 3px;
+}
